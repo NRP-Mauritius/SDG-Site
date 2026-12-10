@@ -334,6 +334,14 @@
           "status": "notstarted"
         },
         {
+          "id": "3-4-1 (1)",
+          "title": "Tasa de mortalidad atribuida a las enfermedades cardiovasculares, el cáncer, la diabetes o las enfermedades respiratorias crónicas",
+          "description": "",
+          "keywords": "",
+          "href": "/SDG-Site/es/3-4-1 (1)/",
+          "status": "complete"
+        },
+        {
           "id": "3-5-1",
           "title": "Cobertura de los tratamientos(farmacológicos y psicosociales y servicios de rehabilitación y postratamiento) de trastornos por abuso de sustancias adictivas",
           "description": "",
@@ -523,7 +531,7 @@
           "description": "",
           "keywords": "",
           "href": "/SDG-Site/es/4-4-1/",
-          "status": "notstarted"
+          "status": "complete"
         },
         {
           "id": "4-5-1",
@@ -947,7 +955,7 @@
           "description": "",
           "keywords": "",
           "href": "/SDG-Site/es/8-9-1/",
-          "status": "notstarted"
+          "status": "complete"
         },
         {
           "id": "8-9-2",
@@ -955,6 +963,14 @@
           "description": "",
           "keywords": "",
           "href": "/SDG-Site/es/8-9-2/",
+          "status": "complete"
+        },
+        {
+          "id": "8-9-2 (1)",
+          "title": "Employed persons in the tourism industries",
+          "description": "",
+          "keywords": "",
+          "href": "/SDG-Site/es/8-9-2 (1)/",
           "status": "complete"
         },
         {
